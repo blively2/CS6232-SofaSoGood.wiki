@@ -27,10 +27,10 @@ Design and implement a revised database schema for RentMe, considering the modif
 * **Administrative interface for report generation**
 
 ### Software and Tools:
-Database: MS SQL Server DBMS
-Development IDE: Visual Studio
-Programming Language: C#
-The application is a desktop (NON-WEB) application using Windows Forms.
+* **Database: MS SQL Server DBMS**
+* **Development IDE: Visual Studio**
+* **Programming Language: C#**
+* **The application is a desktop (NON-WEB) application using Windows Forms.**
 
 ### Development Approach:
 Iterative and incremental development with the application of software development best practices and design patterns.
