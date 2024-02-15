@@ -1,4 +1,4 @@
-# Project Title: Database-Driven Application Development for RentMe Furniture Rental Store
+# Database-Driven Application for RentMe Furniture Rental Store
 
 ## Group Number: CS6232-G3
 
