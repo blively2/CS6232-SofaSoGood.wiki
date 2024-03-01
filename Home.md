@@ -1,4 +1,4 @@
-# Database-Driven Application for RentMe Furniture Rental Store
+# Database-Driven Application for Sofa So Good (Furniture Rental Store)
 
 ## Group Number: CS6232-G3
 
