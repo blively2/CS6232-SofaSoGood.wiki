@@ -8,7 +8,7 @@
 * **Deeksha Namani (Email: dnamani1@my.westga.edu)**
 
 ### Project Overview:
-The purpose of this group project is to apply the principles learned in the Database Systems I and II through the design and implementation of a database-driven application for RentMe, a furniture rental store. The project aims to demonstrate proficiency in:
+The purpose of this group project is to apply the principles learned in the Database Systems I and II through the design and implementation of a database-driven application for Sofa So Good, a furniture rental store. The project aims to demonstrate proficiency in:
 * **Database design and normalization**
 * **SQL query formulation including DDL and DML**
 * **Implementation of stored procedures**
