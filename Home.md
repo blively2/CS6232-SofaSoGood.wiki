@@ -3,7 +3,7 @@
 ## Group Number: CS6232-G3
 
 ### Group Members:
-* **Stan Shadrix (Email: gshadrix@westga.edu)**
+* **Stan Shadrix, Project Manager (Email: gshadrix@westga.edu)**
 * **Benjamin Lively (Email: blively@my.westga.edu)**
 * **Deeksha Namani (Email: dnamani1@my.westga.edu)**
 
