@@ -1,6 +1,6 @@
 ## Deliverables for Iteration 1
 
-### 1. Database Creation and Setup
+### 1. Database Creation and Setup(Combination Responsibility)
 - **Deliverable:** 
   - A fully established database named `CS6232-g#`, where `#` is your group number, including:
     - Creation of the database structure.
@@ -9,14 +9,14 @@
 
 ### 2. Application Development Features
 Implement key application features focusing on employee interactions:
-- **Employee Authentication:** 
+- **Employee Authentication:** (Benjamin)
   - Implement login and logout functionalities. Initially, passwords can be stored in plain text.
-- **User Interface Enhancements:** 
+- **User Interface Enhancements:** (Benjamin)
   - Display the name and username of the logged-in user across all views.
 - **Customer Management:** 
-  - **Registration:** Allow employees to register new customers with appropriate field validations.
-  - **Editing:** Permit editing of customer details, with necessary validations.
-  - **Search:** Implement a feature to search for customers based on ID, phone number, or name.
+  - **Registration:** Allow employees to register new customers with appropriate field validations.(Stan)
+  - **Editing:** Permit editing of customer details, with necessary validations.(Deeksha)
+  - **Search:** Implement a feature to search for customers based on ID, phone number, or name.(Benjamin)
 
 ### 3. GitHub Repository Management
 - **Deliverable:** 
